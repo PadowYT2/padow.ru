@@ -1,0 +1,5 @@
+"$schema" = "./node_modules/wrangler/config-schema.json"
+name = "padow-ru"
+main = "src/index.ts"
+compatibility_date = "2026-05-07"
+workers_dev = false
